@@ -26,6 +26,12 @@
     networkmanager.enable = true;
   };
 
+  # Needed for Jellyfin hardware transcoding
+  hardware.graphics = {
+    enable = true;
+    extraPackages = with pkgs; [ intel-media-driver ];
+  };
+
   services = {
     logind.settings.Login.HandleLidSwitch = "ignore";
     openssh.enable = true;
