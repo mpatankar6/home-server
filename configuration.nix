@@ -71,11 +71,13 @@
     extraGroups = [ "wheel" ];
     shell = pkgs.fish;
     packages = with pkgs; [
+      btop
       dig
       fastfetch
       gh
       git
       lsof
+      nh
       vim
     ];
   };
