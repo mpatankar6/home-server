@@ -23,6 +23,7 @@
             "radarr.home.arpa"
             "sonarr.home.arpa"
             "jellyfin.home.arpa"
+            "obsidian.home.arpa"
           ];
     };
   };
