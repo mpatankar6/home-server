@@ -15,7 +15,6 @@ in
       "http://radarr.home.arpa" = mkProxy 7878;
       "http://sonarr.home.arpa" = mkProxy 8989;
       "http://jellyfin.home.arpa" = mkProxy 8096;
-      "http://obsidian.home.arpa" = mkProxy 5984;
     };
   };
   networking.firewall.allowedTCPPorts = [

@@ -56,13 +56,13 @@
     };
   };
 
-  # Repo for syncing org files across machines
-  # Use `git clone mihir@192.168.1.90:/srv/git/org.git ~/Documents/org`
+  # Repo for syncing the Obsidian Notes vault across machines
+  # Use `git clone mihir@192.168.1.90:/srv/git/notes.git ~/Documents/Notes`
   systemd.tmpfiles.rules = [ "d /srv/git 0755 mihir users -" ];
-  system.activationScripts.orgGitRepo = ''
-    if [ ! -e /srv/git/org.git ]; then
-      ${pkgs.git}/bin/git init --bare -b main /srv/git/org.git
-      chown -R mihir:users /srv/git/org.git
+  system.activationScripts.notesGitRepo = ''
+    if [ ! -e /srv/git/notes.git ]; then
+      ${pkgs.git}/bin/git init --bare -b main /srv/git/notes.git
+      chown -R mihir:users /srv/git/notes.git
     fi
   '';
 
