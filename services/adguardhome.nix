@@ -17,12 +17,12 @@
             enabled = true;
           })
           [
-            "adguard.home.arpa"
-            "transmission.home.arpa"
-            "prowlarr.home.arpa"
-            "radarr.home.arpa"
-            "sonarr.home.arpa"
-            "jellyfin.home.arpa"
+	    "adguard.mihirpatankar.com"
+            "transmission.mihirpatankar.com"
+            "prowlarr.mihirpatankar.com"
+            "radarr.mihirpatankar.com"
+            "sonarr.mihirpatankar.com"
+            "jellyfin.mihirpatankar.com"
           ];
     };
   };
