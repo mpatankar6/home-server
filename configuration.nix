@@ -37,11 +37,6 @@
     openssh.enable = true;
   };
 
-  programs.fish = {
-    enable = true;
-    interactiveShellInit = "set -g fish_greeting";
-  };
-
   # Limit battery charge so it doesn't blow up
   systemd.services.battery-charge-threshold = {
     description = "Cap battery charge at 60%";
@@ -69,7 +64,6 @@
   users.users.mihir = {
     isNormalUser = true;
     extraGroups = [ "wheel" ];
-    shell = pkgs.fish;
     packages = with pkgs; [
       btop
       dig
@@ -78,8 +72,17 @@
       git
       lsof
       nh
-      vim
     ];
+  };
+
+  programs.neovim = {
+    enable = true;
+    viAlias = true;
+    vimAlias = true;
+    configure.customRC = ''
+      colorscheme vim
+      set laststatus=1
+    '';
   };
 
   security.sudo.wheelNeedsPassword = false;
