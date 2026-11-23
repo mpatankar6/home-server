@@ -17,12 +17,13 @@
             enabled = true;
           })
           [
-	    "adguard.mihirpatankar.com"
-            "transmission.mihirpatankar.com"
+            "adguard.mihirpatankar.com"
+            "irc.mihirpatankar.com"
+            "jellyfin.mihirpatankar.com"
             "prowlarr.mihirpatankar.com"
             "radarr.mihirpatankar.com"
             "sonarr.mihirpatankar.com"
-            "jellyfin.mihirpatankar.com"
+            "transmission.mihirpatankar.com"
           ];
     };
   };
