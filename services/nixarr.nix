@@ -9,8 +9,14 @@
 
     jellyfin.enable = true;
 
+    vpn = {
+      enable = true;
+      wgConf = "/data/.secret/vpn/wg.conf";
+    };
+
     transmission = {
       enable = true;
+      vpn.enable = true;
       peerPort = 50005;
       extraSettings = {
         rpc-host-whitelist-enabled = false;
