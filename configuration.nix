@@ -47,6 +47,8 @@
       ExecStart = pkgs.writeShellScript "battery-charge-threshold" ''
         echo 50 > /sys/class/power_supply/BAT0/charge_control_start_threshold
         echo 60 > /sys/class/power_supply/BAT0/charge_control_end_threshold
+        # Dell only honors the thresholds in Custom mode (default is Adaptive)
+        echo Custom > /sys/class/power_supply/BAT0/charge_types
       '';
     };
   };
