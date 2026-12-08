@@ -1,7 +1,8 @@
 {
-  services.prowlarr.settings.auth.required = "DisabledForLocalAddresses";
   services.radarr.settings.auth.required = "DisabledForLocalAddresses";
   services.sonarr.settings.auth.required = "DisabledForLocalAddresses";
+  services.radarr.settings.server.allowedhosts = "radarr.mihirpatankar.com";
+  services.sonarr.settings.server.allowedhosts = "sonarr.mihirpatankar.com";
   nixarr = {
     enable = true;
     mediaDir = "/data/media";
@@ -20,24 +21,6 @@
       peerPort = 50005;
       extraSettings = {
         rpc-host-whitelist-enabled = false;
-      };
-    };
-
-    prowlarr = {
-      enable = true;
-      settings-sync = {
-        enable-nixarr-apps = true;
-        indexers = [
-          {
-            sort_name = "cinemaz";
-            name = "CinemaZ";
-            fields = {
-              username.secret = "/data/.secret/cinemaz-username";
-              password.secret = "/data/.secret/cinemaz-password";
-              pid.secret = "/data/.secret/cinemaz-pid";
-            };
-          }
-        ];
       };
     };
 

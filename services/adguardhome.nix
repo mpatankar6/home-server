@@ -20,7 +20,6 @@
             "adguard.mihirpatankar.com"
             "irc.mihirpatankar.com"
             "jellyfin.mihirpatankar.com"
-            "prowlarr.mihirpatankar.com"
             "radarr.mihirpatankar.com"
             "sonarr.mihirpatankar.com"
             "transmission.mihirpatankar.com"

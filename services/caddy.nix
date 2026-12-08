@@ -14,7 +14,6 @@ in
     virtualHosts = {
       "adguard.mihirpatankar.com" = mkProxy 3000;
       "transmission.mihirpatankar.com" = mkProxy 9091;
-      "prowlarr.mihirpatankar.com" = mkProxy 9696;
       "radarr.mihirpatankar.com" = mkProxy 7878;
       "sonarr.mihirpatankar.com" = mkProxy 8989;
       "jellyfin.mihirpatankar.com" = mkProxy 8096;
